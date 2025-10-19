@@ -5,11 +5,13 @@
   "main": "index.js",
   "type": "module",
   "dependencies": {
+    "colors": "^1.4.0",
     "left-pad": "^1.3.0",
     "upper-case": "^2.0.2"
   },
   "scripts": {
     "ex1": "node index",
+    "ex2": "node index2",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
